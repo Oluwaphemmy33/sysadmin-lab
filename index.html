@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sysadmin Lab</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<header><nav><a href="#">Sysadmin Lab</a><a href="#curriculum">Curriculum</a></nav></header>
+<main>
+  <section class="hero">
+    <p class="eyebrow">MICROSOFT SYSTEMS ADMINISTRATION</p>
+    <h1>Practice the work.<br>Build your skills.</h1>
+    <p>Work through realistic support tickets and infrastructure decisions in your browser.</p>
+    <a class="primary" href="#lab/windows">Start Foundations</a>
+  </section>
+  <section id="workspace" hidden aria-labelledby="lab-title">
+    <a href="#curriculum">← Curriculum</a>
+    <h2 id="lab-title" tabindex="-1"></h2>
+    <p id="brief"></p>
+    <p id="step"></p>
+    <div id="choices"></div>
+    <p id="feedback" role="status"></p>
+    <button id="next" class="primary" hidden>Next objective</button>
+    <a id="next-lab" class="primary" hidden>Next lab</a>
+  </section>
+  <section id="curriculum">
+    <div class="section-heading"><h2>Curriculum</h2><p id="progress"></p></div>
+    <div id="levels"></div>
+    <noscript>Enable JavaScript to use the curriculum and labs.</noscript>
+  </section>
+</main>
+<footer>Independent training simulator · Progress is stored in this browser.</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
