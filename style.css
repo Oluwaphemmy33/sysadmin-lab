@@ -5,9 +5,12 @@ a{color:#adf0d7}
 header{border-bottom:1px solid #34404b}
 nav,main,footer{width:min(1070px,calc(100% - 2rem));margin:auto}
 nav{display:flex;justify-content:space-between;padding:1.2rem 0}
+nav{flex-wrap:wrap;gap:.75rem}
 nav a{font-weight:700;text-decoration:none}
 .hero{padding:clamp(2rem,8vw,6rem) 0;border-bottom:1px solid #34404b}
 .hero p{max-width:45ch}
+.hero .primary{margin:.25rem 0}
+#windows-lab{margin-top:2rem;background:#182530;padding:clamp(1rem,4vw,2rem);border:1px solid #34404b;border-radius:14px}
 .eyebrow{color:#adf0d7;font-size:.75rem;letter-spacing:.16em;font-weight:800}
 h1{font-size:clamp(2.8rem,8vw,6rem);line-height:1;margin:.4rem 0;letter-spacing:-.055em}
 h2{font-size:clamp(1.6rem,4vw,2.5rem);margin:.5rem 0}

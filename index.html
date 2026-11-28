@@ -5,7 +5,7 @@
 <title>Sysadmin Lab</title>
 <link rel="stylesheet" href="style.css">
 <body>
-<header><nav><a href="#">Sysadmin Lab</a><a href="#simulator">Simulator</a><a href="#curriculum">Curriculum</a></nav></header>
+<header><nav><a href="#">Sysadmin Lab</a><a href="#simulator">Simulator</a><a href="#windows-lab">Windows Lab</a><a href="#curriculum">Curriculum</a></nav></header>
 <main>
   <section class="hero">
     <p class="eyebrow">MICROSOFT SYSTEMS ADMINISTRATION</p>
@@ -13,6 +13,18 @@
     <p>Work through realistic support tickets and infrastructure decisions in your browser.</p>
     <a class="primary" href="#lab/windows">Start Foundations</a>
     <a class="primary" href="#simulator">Open file-server lab</a>
+    <a class="primary" href="#windows-lab">Launch Windows Lab</a>
+  </section>
+  <section id="windows-lab" aria-labelledby="windows-lab-title">
+    <p class="eyebrow">PRIVATE PILOT</p>
+    <h2 id="windows-lab-title">Windows Server 2025 Datacenter</h2>
+    <p>Invited learners can open the Windows desktop in a browser through Azure Bastion.</p>
+    <ol>
+      <li>Sign in to Azure with the account approved for the pilot.</li>
+      <li>Open the virtual machine identified in your pilot invitation.</li>
+      <li>On the VM page, select <strong>Connect</strong>, then <strong>Bastion</strong>. Enter the Windows credentials you received privately.</li>
+    </ol>
+    <a class="primary" href="https://portal.azure.com/#view/HubsExtension/BrowseResource/resourceType/Microsoft.Compute%2FVirtualMachines">Open Azure virtual machines</a>
   </section>
   <section id="simulator" aria-labelledby="sim-title" hidden>
     <header class="sim-header">

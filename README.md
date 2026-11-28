@@ -13,3 +13,5 @@ Use GitHub Pages with the `main` branch and the repository root as the source. T
 ## Training scope
 
 Open **Simulator** to configure volumes and SMB shares on a simulated server. The Storage and SMB controls and the limited PowerShell command interpreter operate on the same in-page server state. The guide automatically verifies six objectives, and Reset lab restores the starting configuration. Simulated changes are scoped to the current page session.
+
+**Launch Windows Lab** provides browser access instructions for the private Windows Server 2025 pilot. Invited learners sign into Azure and open the VM through Bastion. Azure access and Windows credentials are granted separately from the course site.
