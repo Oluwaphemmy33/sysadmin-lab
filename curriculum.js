@@ -54,7 +54,8 @@ export const levels = [
         "DNS and DHCP — zones, records, scopes and reservations"
       ],
       [
-        "File services — NTFS, shares, DFS, quotas and FSRM"
+        "File services — NTFS, shares, DFS, quotas and FSRM",
+        "simulator"
       ],
       [
         "PowerShell — cmdlets, pipeline, variables, remoting and modules"

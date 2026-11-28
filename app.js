@@ -1,4 +1,5 @@
 import { levels, labs } from './curriculum.js';
+import { renderSimulator } from './simulator.js';
 
 const element = id => document.getElementById(id);
 const completed = new Set();
@@ -24,7 +25,7 @@ function showCurriculum() {
       const item = document.createElement('li');
       if (id) {
         const link = document.createElement('a');
-        link.href = `#lab/${id}`;
+        link.href = id === 'simulator' ? '#simulator' : `#lab/${id}`;
         link.textContent = name;
         item.append(link);
         if (completed.has(id)) item.append(' · Completed');
@@ -39,6 +40,7 @@ function showCurriculum() {
 }
 
 function openLab() {
+  renderSimulator(location.hash === '#simulator');
   const id = location.hash.slice(5);
   const workspace = element('workspace');
   workspace.hidden = !location.hash.startsWith('#lab/') || !Object.hasOwn(labs, id);

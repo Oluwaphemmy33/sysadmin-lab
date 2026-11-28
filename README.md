@@ -1,6 +1,6 @@
 # Sysadmin Lab
 
-Sysadmin Lab is a browser-based training project for Windows and Microsoft systems administration. The initial release contains eight Foundations scenarios with two checked objectives each, immediate feedback, and browser-local progress. The curriculum also outlines Levels 2–4.
+Sysadmin Lab is a browser-based training project for Windows and Microsoft systems administration. It contains eight Foundations scenarios with immediate feedback and browser-local progress, plus a hands-on Core Administration file-server lab. The curriculum outlines additional topics for Levels 2–4.
 
 ## Run locally
 
@@ -12,4 +12,4 @@ Use GitHub Pages with the `main` branch and the repository root as the source. T
 
 ## Training scope
 
-The first release uses guided decisions and simulated evidence. It does not execute PowerShell commands or apply changes to Windows or Microsoft cloud environments.
+Open **Simulator** to configure volumes and SMB shares on a simulated server. The Storage and SMB controls and the limited PowerShell command interpreter operate on the same in-page server state. The guide automatically verifies six objectives, and Reset lab restores the starting configuration. Simulated changes are scoped to the current page session.

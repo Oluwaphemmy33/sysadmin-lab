@@ -5,13 +5,76 @@
 <title>Sysadmin Lab</title>
 <link rel="stylesheet" href="style.css">
 <body>
-<header><nav><a href="#">Sysadmin Lab</a><a href="#curriculum">Curriculum</a></nav></header>
+<header><nav><a href="#">Sysadmin Lab</a><a href="#simulator">Simulator</a><a href="#curriculum">Curriculum</a></nav></header>
 <main>
   <section class="hero">
     <p class="eyebrow">MICROSOFT SYSTEMS ADMINISTRATION</p>
     <h1>Practice the work.<br>Build your skills.</h1>
     <p>Work through realistic support tickets and infrastructure decisions in your browser.</p>
     <a class="primary" href="#lab/windows">Start Foundations</a>
+    <a class="primary" href="#simulator">Open file-server lab</a>
+  </section>
+  <section id="simulator" aria-labelledby="sim-title" hidden>
+    <header class="sim-header">
+      <div><p class="eyebrow">CORE ADMINISTRATION · FS01</p><h2 id="sim-title" tabindex="-1">Engineering file server</h2></div>
+      <a href="#curriculum">Back to curriculum</a>
+    </header>
+    <div class="sim-layout">
+      <div class="sim-tools">
+        <section class="sim-panel">
+          <h3>Storage</h3>
+          <ul id="volumes" aria-label="Current volumes"></ul>
+          <form id="create-volume">
+            <fieldset><legend>Format Disk 1 · 100 GB available</legend>
+              <label>Drive letter <select name="letter"><option>P</option><option>Q</option></select></label>
+              <label>Label <input name="label" required maxlength="32"></label>
+              <label>File system <select name="system"><option>NTFS</option><option>ReFS</option></select></label>
+              <label>Allocation unit <select name="unit"><option value="4096">4 KB</option><option value="65536">64 KB</option></select></label>
+              <button type="submit">Format disk</button>
+            </fieldset>
+          </form>
+          <button id="extend-archive" type="button">Extend Archive to 50 GB</button>
+        </section>
+        <section class="sim-panel">
+          <h3>Folders and SMB shares</h3>
+          <p id="folders"></p>
+          <ul id="shares" aria-label="Current SMB shares"></ul>
+          <form id="share-settings">
+            <fieldset><legend>Engineering share</legend>
+              <label>Path <input name="path" placeholder="P:\Engineering" required></label>
+              <label>Engineering Staff <select name="staff"><option>Read</option><option>Change</option><option>Full</option></select></label>
+              <label>Administrators <select name="admins"><option>Full</option><option>Change</option></select></label>
+              <label>Everyone <select name="everyone"><option>None</option><option>Read</option></select></label>
+              <label class="sim-check"><input type="checkbox" name="abe"> Access-based enumeration</label>
+              <label class="sim-check"><input type="checkbox" name="encrypted"> SMB encryption</label>
+              <button type="submit">Apply share settings</button>
+            </fieldset>
+          </form>
+          <button id="remove-old" type="button">Stop sharing OldData</button>
+          <button id="remove-engineering" type="button" hidden>Stop sharing Engineering</button>
+        </section>
+        <section class="sim-panel">
+          <h3>PowerShell simulator</h3>
+          <p>Enter <code>help</code> to list supported commands.</p>
+          <pre id="console-output" tabindex="0" aria-label="PowerShell output"></pre>
+          <form id="console-form">
+            <label for="command">PS C:\&gt;</label>
+            <input id="command" autocomplete="off" spellcheck="false" required>
+            <button type="submit">Run</button>
+          </form>
+        </section>
+      </div>
+      <aside class="sim-panel sim-guide" aria-labelledby="guide-title">
+        <h3 id="guide-title">Lab guide</h3>
+        <p>Prepare storage and an encrypted SMB share for Engineering. Remove the obsolete share while preserving its files.</p>
+        <progress id="sim-progress" max="6" value="0" aria-label="Completed objectives"></progress>
+        <p id="sim-status" role="status"></p>
+        <ol id="objectives"></ol>
+        <p id="sim-feedback" role="status"></p>
+        <button id="reset-simulator" type="button">Reset lab</button>
+        <p>Server changes last until you refresh this page or reset the lab.</p>
+      </aside>
+    </div>
   </section>
   <section id="workspace" hidden aria-labelledby="lab-title">
     <a href="#curriculum">← Curriculum</a>

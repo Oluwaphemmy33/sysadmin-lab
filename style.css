@@ -30,3 +30,32 @@ ul{list-style:none;padding:0;margin:0}
 li{padding:.55rem 0;border-top:1px solid #34404b}
 footer{padding:2rem 0;font-size:.875rem}
 :focus-visible{outline:3px solid #ffd38a;outline-offset:3px}
+.sim-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;padding:1.5rem 0;margin-bottom:1rem}
+.sim-header p{margin:0}
+.sim-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:1rem;align-items:start}
+.sim-tools{display:grid;gap:1rem;min-width:0}
+.sim-panel{min-width:0;background:#182530;border:1px solid #34404b;border-radius:12px;padding:1.1rem}
+.sim-panel ul{margin:.8rem 0;overflow-wrap:anywhere}
+.sim-panel button{background:#284557;color:#eef3f9;margin-top:.5rem}
+.sim-panel button:hover:enabled{background:#375b70}
+.sim-panel fieldset{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.65rem;margin:1rem 0 .5rem;border:1px solid #617586;border-radius:8px}
+.sim-panel legend{padding:0 .35rem}
+.sim-panel label{display:grid;gap:.25rem;min-width:0}
+.sim-panel label.sim-check{display:flex;align-items:center}
+.sim-panel input:not([type=checkbox]),.sim-panel select{min-width:0;width:100%;padding:.5rem;background:#101820;color:inherit;border:1px solid #617586;border-radius:5px;font:inherit}
+.sim-panel fieldset button{justify-self:start}
+.sim-guide{position:sticky;top:1rem}
+.sim-guide progress{width:100%;accent-color:#adf0d7}
+.sim-guide ol{padding-inline-start:1.45rem}
+.sim-guide .done{color:#adf0d7}
+.sim-guide details{color:#c2cbd5}
+.sim-guide details p{margin:.25rem 0 .5rem}
+.sim-guide summary{cursor:pointer}
+#console-output{max-height:14rem;min-height:5rem;overflow:auto;padding:.75rem;background:#0b131a;border:1px solid #34404b;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere}
+#console-form{display:flex;gap:.5rem;align-items:center}
+#console-form label{white-space:nowrap;font-family:monospace}
+#console-form button{margin:0}
+@media(max-width:760px){
+  .sim-layout{grid-template-columns:minmax(0,1fr)}
+  .sim-guide{position:static}
+}
